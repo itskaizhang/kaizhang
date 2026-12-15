@@ -1,0 +1,42 @@
+body {
+    background-color: #f6ece7;
+    color: #223b79;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 20vh;
+    font-family: "National Park";
+    font-size: 30px;
+}
+
+.writing-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0% 25%;
+    font-family: "Scoutie Sans";
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.entry {
+    margin-bottom: 10vh;
+}
+
+.date {
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+hr { 
+    border: none;
+    border-top: 2px dotted #223b79; 
+    width: 100%;
+    margin: 25px 0;
+}
