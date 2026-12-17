@@ -55,3 +55,8 @@ hr {
     margin-top: 40px;
 }
 
+@media (max-width: 767px) {
+    .writing-section {
+        margin: 0% 15%;
+    }
+}
