@@ -1,20 +1,29 @@
 body {
-    background-color: #ffffff;
-    font-family: "arial";
-    font-size: 14px;
-
+    background-color: #f8eede;
+    font-family: "Scoutie Sans";
 }
 
 ::selection {
-    background-color: black;
-    color: rgb(255, 255, 255);
+    background-color: rgb(34, 30, 236);
+    color: rgb(228, 231, 255);
 }
 
-.container {
+h1 {
+    font-family: "National Park";
+    font-weight: 400;
+}
+
+
+.container-title {
     display: flex;
     justify-content: center;
     align-items: flex-end; 
-    height: 20vh;
+    height: 30vh;
+}
+
+.name-title {
+    font-family: "National Park";
+    font-size: 75px;
 }
 
 .about-container {
@@ -22,15 +31,20 @@ body {
     flex-direction: column; 
     justify-content: center;
     text-align: center;
+    margin-top: 25px;
 }
 
 .about {
-    margin: 0 35vw;
-    line-height: 18px;
+    margin: 0 20vw;
+    line-height: 22px;
+    font-size: 16px;
 }
 
-.name {
-    font-weight: bold;
+.about-page {
+    margin: 0 30vw;
+    margin-bottom: 80px;
+    line-height: 30px;
+    font-size: 22px;
 }
 
 /* navbar */
@@ -39,6 +53,7 @@ body {
     justify-content: center;
     text-align: center;
     align-items: center;
+    margin-top: -80px;
 }
 
 .navlinks {
@@ -46,17 +61,19 @@ body {
     display: flex;
     padding: 0;
     margin: 20px 0 20px 0; 
-    gap: 1rem;
+    gap: 2rem;
 }
 
+
 a:link {
-    color: gray;
+    text-decoration: none;
 }
 
 a:visited {
-    color: gray;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
 }
 
-a:active {
-    color: rgb(70, 66, 189);
+a:hover {
+    color: rgb(31, 0, 183);
 }
