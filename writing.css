@@ -61,3 +61,11 @@ hr {
         margin: 0% 10%;
     }
 }
+
+a {
+    color: rgb(90, 131, 185);
+}
+
+a:hover {
+    color:#895ab9
+}
